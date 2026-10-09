@@ -17,6 +17,8 @@ An open benchmark of 119 multilingual queries across recruiting, B2B prospecting
 - **[lessie-skill](https://github.com/LessieAI/lessie-skill)**: people and company search and enrichment, packaged as a skill for Claude Code and Codex
 - **[@lessie/cli](https://www.npmjs.com/package/@lessie/cli)** and **@lessie/mcp-server**: the same agent capabilities as a CLI and an MCP server
 - **[mcp-hub](https://github.com/shanezchang/mcp-hub)**: my own MCP server hub, context and conventions for AI coding tools
+- **[Sideword](https://github.com/shanezchang/sideword)**: offline, keyboard-first English vocabulary practice in the terminal
+- **[Plotip](https://github.com/shanezchang/plotip)**: IP lookup on a map, plus browsing a region's IPv4/IPv6 ranges
 
 ## What I work on
 
