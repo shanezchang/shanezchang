@@ -27,7 +27,7 @@ AI agent engineer in Shenzhen — building [Lessie AI](https://lessie.ai/) at Su
 > **EMNLP** (organized by ACL's SIGDAT) is one of the world's premier international conferences in AI and natural language processing. Its **Industry Track** spotlights peer-reviewed systems and benchmarks built for real-world deployment.
 
 **[PeopleSearchBench: Evaluating AI-Powered People Search Platforms with Criteria-Grounded Verification](https://aclanthology.org/2026.emnlp-industry.66/)**  
-EMNLP 2026 Industry Track · Corresponding author · [ACL Anthology](https://aclanthology.org/2026.emnlp-industry.66/) · [arXiv](https://arxiv.org/abs/2603.27476) · [GitHub](https://github.com/LessieAI/people-search-bench) · [Story](https://shanezchang.github.io/projects/people-search-bench/)
+EMNLP 2026 Industry Track · Co-author · [ACL Anthology](https://aclanthology.org/2026.emnlp-industry.66/) · [arXiv](https://arxiv.org/abs/2603.27476) · [GitHub](https://github.com/LessieAI/people-search-bench) · [Story](https://shanezchang.github.io/projects/people-search-bench/)
 
 Built and open-sourced the first public benchmark designed specifically for AI people-search agents across recruiting, B2B prospecting, expert discovery, and creator search — replacing subjective model grading with verifiable real-world evidence.
 
