@@ -8,6 +8,7 @@ AI agent engineer in Shenzhen — building [Lessie AI](https://lessie.ai/) at Su
 
 | | Project | What it does | Links |
 | :-: | :--- | :--- | :--- |
+| <img src="assets/unshill.svg" width="24" height="24" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM Reddit astroturfing auditor, link-less brand tracker, and interactive diagnostic workbench (`Python`, `PostgreSQL 17`, MIT) | [Repo](https://github.com/shanezchang/unshill) · [Proposal](https://github.com/shanezchang/unshill/blob/main/docs/RESEARCH_PROPOSAL.md) |
 | <img src="assets/osko.png" width="24" height="24" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Persistent local flight recorder for macOS & Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-mac.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
 | <img src="assets/duologue.svg" width="24" height="24" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your own laptop — no bot joins the call (`v1.1.0` public; `1.2.0` in progress locally) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
 | <img src="assets/plotip.svg" width="22" height="22" alt="Plotip" /> | **[Plotip](https://github.com/shanezchang/plotip)** | Offline IP geolocation and regional CIDR explorer on a self-hosted world map — zero paid map APIs | [Site](https://plotip.vercel.app/) · [Case](https://shanezchang.github.io/projects/plotip/) |
