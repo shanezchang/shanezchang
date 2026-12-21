@@ -15,7 +15,7 @@ AI agent engineer in Shenzhen — working on [Lessie AI](https://lessie.ai/) and
 
 | | Project | Summary | Links |
 | :-: | :--- | :--- | :--- |
-| <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM cross-community provenance defense against link-less astroturfing on Reddit & Hacker News, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint v4.1](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.1.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
+| <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM cross-community provenance defense against link-less astroturfing on Reddit & Hacker News, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint v4.2](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.2.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
 | <img src="assets/osko.png" width="22" height="22" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-app.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
 | <img src="assets/duologue.svg" width="22" height="22" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your laptop — no bot joins the call (`v1.2.0`, MIT) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
 
@@ -44,10 +44,10 @@ EMNLP 2026 Industry Track · Co-author · [ACL Anthology](https://aclanthology.o
 
 Open benchmark of 119 multilingual queries across recruiting, B2B prospecting, expert discovery, and creator search, replacing holistic LLM scoring with per-criterion live web verification.
 
-**[Unshill: Defending Search-Augmented LLMs Against Link-less Astroturfing via Cross-Community Provenance](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.1.pdf)**  
-Preprint (v4.1, 2026) · Sole Author · [Live Demo](https://unshill-web.pages.dev) · [Preprint v4.1 PDF](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.1.pdf) · [GitHub](https://github.com/shanezchang/unshill) · [LaTeX](https://github.com/shanezchang/unshill/blob/main/paper/main.tex)
+**[Unshill: Defending Search-Augmented LLMs Against Link-less Astroturfing via Cross-Community Provenance](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.2.pdf)**  
+Preprint (v4.2, 2026) · Sole Author · [Live Demo](https://unshill-web.pages.dev) · [Preprint v4.2 PDF](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v4.2.pdf) · [GitHub](https://github.com/shanezchang/unshill) · [LaTeX](https://github.com/shanezchang/unshill/blob/main/paper/main.tex)
 
-Cross-platform Reddit & Hacker News study (1,272 live frontier-LLM RAG trials) showing link-less astroturfing makes naive URL filters backfire, and introducing a zero-LLM account-provenance defense (`75.4%` leak-free HN F1 / `77.9%` Founders-Only F1; `−91.1%` Reddit & `−80.3%` real Ask HN hijacking).
+Cross-platform Reddit & Hacker News study (1,272 live frontier-LLM RAG trials) showing link-less astroturfing makes naive URL filters backfire, and introducing a zero-LLM account-provenance defense (`0.804` zero-shot HN PR-AUC / `72.7%` standardized HN F1; `−91.1%` Reddit & `−56.4%` 100%-hydrated Ask HN hijacking).
 
 ## Background
 
