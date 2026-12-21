@@ -16,7 +16,7 @@ AI agent engineer in Shenzhen — working on [Lessie AI](https://lessie.ai/) and
 | | Project | Summary | Links |
 | :-: | :--- | :--- | :--- |
 | <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM account-graph defense against undisclosed Reddit astroturfing, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v3.0.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
-| <img src="assets/osko.png" width="22" height="22" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-mac.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
+| <img src="assets/osko.png" width="22" height="22" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-app.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
 | <img src="assets/duologue.svg" width="22" height="22" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your laptop — no bot joins the call (`v1.2.0`, MIT) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
 
 <details>
