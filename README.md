@@ -2,7 +2,7 @@
 
 AI agent engineer in Shenzhen — working on [Lessie AI](https://lessie.ai/) and [hiCreator](https://hicreator.ai/) at Superlinear, writing local tools in Rust and Python, and publishing open evaluation work.
 
-[Website](https://shanezchang.github.io/) · [中文](https://shanezchang.github.io/cn/) · [Projects](https://shanezchang.github.io/projects/) · [Resume](https://shanezchang.github.io/resume/en/) · [X](https://x.com/ShaneZChang) · [LinkedIn](https://www.linkedin.com/in/shanezchang/)
+[Website](https://shanezchang.github.io/) · [中文](https://shanezchang.github.io/cn/) · [Projects](https://shanezchang.github.io/projects/) · [Resume](https://shanezchang.github.io/resume/en/) · [Google Scholar](https://scholar.google.com/citations?user=jES2lKwAAAAJ) · [ORCID](https://orcid.org/0009-0009-2776-7483) · [X](https://x.com/ShaneZChang) · [LinkedIn](https://www.linkedin.com/in/shanezchang/)
 
 ## Work (Superlinear)
 
