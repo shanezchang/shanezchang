@@ -4,15 +4,20 @@ AI agent engineer in Shenzhen — working on [Lessie AI](https://lessie.ai/) and
 
 [Website](https://shanezchang.github.io/) · [中文](https://shanezchang.github.io/cn/) · [Projects](https://shanezchang.github.io/projects/) · [Writing](https://shanezchang.github.io/writing/) · [Resume](https://shanezchang.github.io/resume/en/) · [X](https://x.com/ShaneZChang) · [LinkedIn](https://www.linkedin.com/in/shanezchang/)
 
-## Featured Projects
+## Work (Superlinear)
+
+| | Product | Summary | Links |
+| :-: | :--- | :--- | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lessie-dark.svg" /><img src="assets/lessie-light.svg" width="20" height="20" alt="Lessie AI" /></picture> | **[Lessie AI](https://lessie.ai/)** | AI people-search engine — multi-agent core plus `@lessie/cli`, `@lessie/mcp-server`, and `lessie-skill` | [Site](https://lessie.ai/) · [npm](https://www.npmjs.com/package/@lessie/cli) · [Skill](https://github.com/LessieAI/lessie-skill) · [Case](https://shanezchang.github.io/projects/lessie/) |
+| <img src="assets/hicreator.svg" width="22" height="22" alt="hiCreator" /> | **[hiCreator](https://hicreator.ai/)** | Global creator marketing AI platform — remote Streamable HTTP MCP (OAuth 2.1) & `hicreator-agent` Skill | [Site](https://hicreator.ai/) · [Skills](https://hicreator.ai/skills) · [Repo](https://github.com/Archivev/hicreator-agent) · [Case](https://shanezchang.github.io/projects/hicreator/) |
+
+## Open Source
 
 | | Project | Summary | Links |
 | :-: | :--- | :--- | :--- |
-| <img src="assets/unshill.svg" width="24" height="24" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM account-graph defense against undisclosed Reddit astroturfing, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v3.0.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
-| <img src="assets/osko.png" width="24" height="24" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-mac.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
-| <img src="assets/duologue.svg" width="24" height="24" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your laptop — no bot joins the call (`v1.2.0`, MIT) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
-| <img src="assets/hicreator.svg" width="24" height="24" alt="hiCreator" /> | **[hiCreator](https://hicreator.ai/)** | Global creator marketing AI platform with remote Streamable HTTP MCP (OAuth 2.1) and Agent Skill (`hicreator-agent`, MIT) | [Site](https://hicreator.ai/) · [Skills](https://hicreator.ai/skills) · [Repo](https://github.com/Archivev/hicreator-agent) · [npm](https://www.npmjs.com/package/hicreator-agent) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lessie-dark.svg" /><img src="assets/lessie-light.svg" width="20" height="20" alt="Lessie AI" /></picture> | **[Lessie CLI / MCP / Skill](https://github.com/LessieAI/lessie-skill)** | Production people-search agent packaged for terminals, Claude Desktop, and coding agents | [npm](https://www.npmjs.com/package/@lessie/cli) · [MCP](https://www.npmjs.com/package/@lessie/mcp-server) |
+| <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM account-graph defense against undisclosed Reddit astroturfing, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v3.0.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
+| <img src="assets/osko.png" width="22" height="22" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-mac.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
+| <img src="assets/duologue.svg" width="22" height="22" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your laptop — no bot joins the call (`v1.2.0`, MIT) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
 
 <details>
 <summary>More small tools &amp; experiments (4)</summary>
