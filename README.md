@@ -15,7 +15,7 @@ AI agent engineer in Shenzhen — working on [Lessie AI](https://lessie.ai/) and
 
 | | Project | Summary | Links |
 | :-: | :--- | :--- | :--- |
-| <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM cross-community provenance defense against link-less astroturfing on Reddit & Hacker News, with live Cloudflare screening app (`Python 3.13`, `PG17`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint v5.1](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.1.pdf) · [Case](https://shanezchang.github.io/projects/unshill/) |
+| <img src="assets/unshill.svg" width="22" height="22" alt="Unshill" /> | **[Unshill](https://github.com/shanezchang/unshill)** | Zero-LLM cross-thread provenance defense against link-less RAG astroturfing on Reddit & Hacker News, with live Cloudflare workbench & Remote MCP (`Python 3.13`, `PG17/SQLite`, MIT) | [Demo](https://unshill-web.pages.dev) · [Preprint v5.7](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.7.pdf) · [Release](https://github.com/shanezchang/unshill/releases/tag/v5.7) · [Case](https://shanezchang.github.io/projects/unshill/) |
 | <img src="assets/osko.png" width="22" height="22" alt="Osko" /> | **[Osko](https://github.com/shanezchang/osko)** | Local hardware flight recorder & power ledger for macOS and Windows in Rust, with read-only MCP (`v1.8.1`, MIT) | [Site](https://osko-app.vercel.app/) · [Case](https://shanezchang.github.io/projects/osko/) |
 | <img src="assets/duologue.svg" width="22" height="22" alt="Duologue" /> | **[Duologue](https://github.com/shanezchang/meeting-bridge)** | Real-time Mandarin–English meeting interpreter on your laptop — no bot joins the call (`v1.2.0`, MIT) | [Site](https://duologue-meeting.vercel.app/) · [Case](https://shanezchang.github.io/projects/duologue/) |
 
@@ -44,10 +44,10 @@ EMNLP 2026 Industry Track · Co-author · [ACL Anthology](https://aclanthology.o
 
 Open benchmark of 119 multilingual queries across recruiting, B2B prospecting, expert discovery, and creator search, replacing holistic LLM scoring with per-criterion live web verification.
 
-**[Unshill: Defending Search-Augmented LLMs Against Link-less Astroturfing via Cross-Community Provenance](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.1.pdf)**  
-Preprint (v5.1, 2026) · Sole Author · [Live Demo](https://unshill-web.pages.dev) · [Preprint v5.1 PDF](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.1.pdf) · [GitHub](https://github.com/shanezchang/unshill) · [LaTeX](https://github.com/shanezchang/unshill/blob/main/paper/main.tex)
+**[Unshill: Defending Search-Augmented LLMs Against Link-less Astroturfing via Cross-Thread Behavioral Provenance](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.7.pdf)**  
+Preprint (v5.7, 2026) · Sole Author · [Live Demo](https://unshill-web.pages.dev) · [Preprint v5.7 PDF](https://github.com/shanezchang/unshill/blob/main/paper/Unshill_Preprint_v5.7.pdf) · [GitHub](https://github.com/shanezchang/unshill) · [LaTeX](https://github.com/shanezchang/unshill/blob/main/paper/main.tex)
 
-Cross-platform Reddit & Hacker News study (`n=1,653` HN accounts / `146k` hydrated items; `1,728` verbatim-logged frontier-LLM RAG trials with negation-aware endorsement parsing) showing link-less astroturfing makes naive URL+keyword filters significantly backfire (`+9.9 pts`, `p=0.0114` on standalone 24 pure-text wild HN threads), and introducing a strictly inductive zero-LLM provenance gate (`70.1%` HN F1 / `0.761` PR-AUC / `1.3%` organic FPR; `−91.0%` Reddit Real-50, `−89.5%` mixed wild HN, and `−77.8%` standalone pure-text wild HN hijacking).
+Cross-platform Reddit & Hacker News study (`n = 1,653` HN accounts / `146k` items; `3,504` primary live RAG trials across four LLM families + DeepSeek-v4.1 & DeBERTa-v3-small controls; 3-human blinded audit `κ = 0.875`) showing naive URL+buzzword filters actively backfire on link-less wild HN threads (`46.9% → 57.3%` shill rate, `p = 0.0114`), while a deterministic zero-LLM provenance gate + comment-scoped filter cuts wild hijacking `82.2%` (`86.7%` clean Top-1, `98.3%` clean peers) at `0.95 ms` / `$0 API` and leads zero-LLM HN detection (`0.771` PR-AUC, `p = 0.0002` vs. Timeline-LLM).
 
 ## Background
 
